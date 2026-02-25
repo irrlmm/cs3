@@ -1,0 +1,26 @@
+{
+  "name": "cs3",
+  "version": "1.0.0",
+  "description": "This is a color synthesizer app utilizing the HCT color space.",
+  "license": "ISC",
+  "author": "Igor Lemeshkin (hello@irrlmm.me)",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "vite",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@material/material-color-utilities": "^0.3.0",
+    "color-namer": "^1.4.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^5.0.0"
+  }
+}

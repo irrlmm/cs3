@@ -1,0 +1,43 @@
+.app {
+  --radius: 12px;
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: var(--window-padding);
+}
+
+.window {
+  max-width: 1100px;
+  margin: 24px auto;
+  background: #0b0d1b;
+  box-shadow: 0 18px 40px rgba(12, 18, 30, 0.14);
+  overflow: hidden;
+  color: var(--fg);
+  --cut: calc(var(--radius));
+  -webkit-clip-path: polygon(
+    var(--cut) 0,
+    calc(100% - var(--cut)) 0,
+    100% var(--cut),
+    100% calc(100% - var(--cut)),
+    calc(100% - var(--cut)) 100%,
+    var(--cut) 100%,
+    0 calc(100% - var(--cut)),
+    0 var(--cut)
+  );
+  clip-path: polygon(
+    var(--cut) 0,
+    calc(100% - var(--cut)) 0,
+    100% var(--cut),
+    100% calc(100% - var(--cut)),
+    calc(100% - var(--cut)) 100%,
+    var(--cut) 100%,
+    0 calc(100% - var(--cut)),
+    0 var(--cut)
+  );
+  border: 1px solid rgba(100, 112, 247);
+  position: relative;
+}
+
+.windowContent {
+  padding: var(--window-padding);
+}

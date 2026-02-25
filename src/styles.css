@@ -1,0 +1,20 @@
+:root {
+  --bg: #0b0d1b;
+  --fg: #6470f7;
+  --card: #ffffff;
+  --text: var(--fg);
+  --radius: 12px;
+  --window-padding: 12px;
+  --pixel-block: 2px;
+  --pixel-inset: 2px;
+}
+
+body {
+  font-family: "DotGothic16", monospace;
+  background: #000;
+  color: var(--text);
+  margin: 0;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.2em;
+}

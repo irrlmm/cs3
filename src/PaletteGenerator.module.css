@@ -1,0 +1,4 @@
+.layout {
+  display: flex;
+  gap: var(--window-padding);
+}

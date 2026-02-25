@@ -1,0 +1,9 @@
+.control {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+}
+
+.input {
+  width: 100%;
+}

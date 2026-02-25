@@ -1,0 +1,46 @@
+# Node
+node_modules/
+npm-debug.log*
+package-lock.json
+.pnpm-debug.log
+
+# Build
+dist/
+.build/
+
+# Vite
+.vite/
+
+# Local env files
+.env
+.env.*.local
+
+# Logs
+logs
+*.log
+
+# macOS
+.DS_Store
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS generated files
+Thumbs.db
+
+# Misc
+coverage/
+.cache/
+
+# npm
+.npm
+
+# yarn
+.yarn/
+
+# lock files
+yarn.lock
+pnpm-lock.yaml
